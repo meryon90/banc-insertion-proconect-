@@ -1,0 +1,11 @@
+# Identifiants Wi-Fi (voir arduino_secrets.example.h)
+arduino_secrets.h
+
+# Images converties en tableaux C, trop lourdes pour le dépôt
+test_affichage/IHM/interstellar.h
+test_affichage/IHM/mains.h
+
+# Fichiers temporaires
+*.bkp
+*.dtmp
+build/
